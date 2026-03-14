@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ciência da Computação</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+<!-- VIDEO DE FUNDO -->
+
+<video autoplay muted loop id="bg-video">
+<source src="assets/killua-electric-gaze.1920x1080.mp4" type="video/mp4">
+</video>
+
+<!-- PARTICULAS -->
+
+<canvas id="particles"></canvas>
+
+<div class="layout">
+
+<!-- MENU LATERAL -->
+
+<aside class="sidebar">
+
+<h1>Ciência da Computação</h1>
+
+<nav>
+
+<ul>
+
+<li onclick="location.href='index.html'">
+<i data-lucide="home"></i>
+Início
+</li>
+
+<li onclick="location.href='aulas.html'">
+<i data-lucide="book"></i>
+Aulas
+</li>
+
+<li>
+<i data-lucide="folder"></i>
+Projetos
+</li>
+
+<li>
+<i data-lucide="tool"></i>
+Ferramentas
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- CONTEÚDO -->
+
+<main class="content">
+
+<h2>Bem-vindo</h2>
+
+<p>
+Este site foi recriado para organizar meus estudos de
+<strong>Ciência da Computação</strong>.
+</p>
+
+<br>
+
+<p>
+Agora ele possui uma identidade própria e foi desenvolvido
+diretamente no Visual Studio Code.
+</p>
+
+<br>
+
+<p>
+Aqui você encontrará:
+</p>
+
+<ul>
+
+<li>Materiais das aulas</li>
+<li>Projetos acadêmicos</li>
+<li>Ferramentas úteis</li>
+
+</ul>
+
+</main>
+
+<!-- PAINEL DIREITO -->
+
+<aside class="rightpanel">
+
+<h3>Avisos</h3>
+
+<p>
+Espaço para links úteis, materiais ou avisos da turma.
+</p>
+
+</aside>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
